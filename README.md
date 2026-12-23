@@ -1,6 +1,11 @@
-# FlowPaste Helper
+# FlowPaste
 
-[FlowPaste](https://flowpaste.app) 剪贴板管理器的自动粘贴助手。
+[FlowPaste](https://newment.github.io/flowpaste/) 的官网和 Helper 下载：主页 `index.html`、Helper 页 `helper.html`、安装包在 `download/`。
+发布在 GitHub Pages：<https://newment.github.io/flowpaste/>（旧地址 <https://newment.github.io/flowpaste-helper/> 会跳转到这里）。
+
+下面是 FlowPaste Helper 的说明。
+
+FlowPaste 剪贴板管理器的自动粘贴助手。
 
 ## 为什么需要 Helper？
 
